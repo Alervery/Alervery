@@ -1,0 +1,79 @@
+<div align="center">
+
+<img src="https://avatars.githubusercontent.com/u/64623792?v=4&amp;s=264" width="128" alt="Alervery 的 GitHub 头像" />
+
+# Alervery
+
+**AI 应用 / 数据工具 / 个人项目**
+
+喜欢折腾 AI、多端应用与数据可视化，把日常需求做成能用的小工具。
+
+[GitHub](https://github.com/Alervery) · [公开仓库](https://github.com/Alervery?tab=repositories) · [联系我](#-联系我)
+
+</div>
+
+---
+
+### 👋 关于我
+
+- 🧩 做一些 Web、浏览器扩展和 Android 小项目，关注实际使用体验。
+- 🧠 使用 Codex 等工具协作开发，持续学习 AI 接口与 Agent 技能。
+- 📊 折腾数据接口、图表和自动化，也整理使用文档与发布版本。
+
+### 🧰 技术栈
+
+<p>
+  <img src="./assets/python.svg" alt="Python" />
+  <img src="./assets/typescript.svg" alt="TypeScript" />
+  <img src="./assets/react.svg" alt="React" />
+  <img src="./assets/fastapi.svg" alt="FastAPI" />
+  <img src="./assets/android.svg" alt="Android" />
+  <img src="./assets/git.svg" alt="Git" />
+</p>
+
+### 📚 正在学习
+
+<details>
+<summary>学习方向与实践（点开）</summary>
+
+| 方向 | 当前实践 | 大概在做什么 |
+| :--- | :--- | :--- |
+| 🐍 Python / FastAPI | API 与数据处理 | 接口聚合、缓存、自动化脚本 |
+| 🟦 TypeScript / React | 多端界面 | Web、浏览器扩展、状态管理 |
+| 🤖 Android / Java | 客户端实践 | 独立 App、本机存储与适配 |
+
+</details>
+
+### 🚀 近期开源项目
+
+| 项目 | 语言 | 简介 |
+| :--- | :--- | :--- |
+| [绊代酱 Bindai](https://github.com/Alervery/bindai) | TypeScript / Java | 基于 BibiGPT-v1 二次开发的 AI 视频学习工具，提供浏览器扩展与 Android App。 |
+| [TdxQuant_skill](https://github.com/Alervery/TdxQuant_skill) | Python / Markdown | 通达信 TdxQuant 接口的 Agent 技能、文档与示例整理。 |
+
+<details>
+<summary>还有一些在折腾的（点开）</summary>
+
+- **行情数据可视化工作台**：React / FastAPI / 图表实践，个人私有项目。
+- **[Miniqmt-skill](https://github.com/Alervery/Miniqmt-skill)**：Fork 自 [xiaxiaoqian/miniqmt-skill](https://github.com/xiaxiaoqian/miniqmt-skill)，用于学习 MiniQMT / XtQuant。
+
+</details>
+
+### 📊 GitHub 数据
+
+<details>
+<summary>查看公开仓库与语言概览</summary>
+
+<p align="center">
+  <img src="./assets/github-overview.svg" width="420" alt="公开仓库概览" />
+  <img src="./assets/languages.svg" width="420" alt="公开仓库主要语言概览" />
+</p>
+
+<sub>公开数据快照；语言仅统计已标注主要语言的仓库，包含 Fork。<a href="https://github.com/Alervery">查看公开活动</a></sub>
+
+</details>
+
+### 📮 联系我
+
+- 🐙 GitHub：[@Alervery](https://github.com/Alervery)
+- 💬 项目问题与建议，欢迎在对应公开仓库的 Issues 中交流。

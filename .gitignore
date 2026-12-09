@@ -1,0 +1,7 @@
+.preview/
+.audit/
+.env
+.env.*
+*.log
+task.json
+progress.txt

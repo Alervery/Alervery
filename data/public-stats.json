@@ -1,0 +1,11 @@
+{
+  "source": "https://api.github.com/users/Alervery/repos",
+  "date": "2026-12-09",
+  "publicRepositories": 31,
+  "nonForkRepositories": 9,
+  "forkRepositories": 22,
+  "languagesByPrimaryRepositoryLanguageIncludingForks": {
+    "TypeScript": 1,
+    "HTML": 1
+  }
+}
