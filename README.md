@@ -50,9 +50,15 @@
 | :--- | :--- | :--- |
 | [绊代酱 Bindai](https://github.com/Alervery/bindai) | TypeScript / Java | 基于 BibiGPT-v1 二次开发的 AI 视频学习工具，提供浏览器扩展与 Android App。 |
 | [TdxQuant_skill](https://github.com/Alervery/TdxQuant_skill) | Python / Markdown | 通达信 TdxQuant 接口的 Agent 技能、文档与示例整理。 |
+| <img src="https://raw.githubusercontent.com/Alervery/qinglan/main/public/assets/qinglan-icon.png" width="22" alt="qinglan" /> [青岚 Qinglan](https://github.com/Alervery/qinglan) | TypeScript / Java / Electron | PC 与 Android 共用的学习罗盘；本地资料、自配 AI、透明悬浮盘，保留开源算法来源。 |
+| <img src="https://raw.githubusercontent.com/Alervery/uviewer-android/main/docs/images/app-icon.svg" width="22" alt="uviewer-android" /> [Uviewer Android](https://github.com/Alervery/uviewer-android) | C++ / Java | 基于 YOUYOU-Remote-ns 的 Android x86_64 适配；原生输入、MediaCodec 与 AAudio。 |
 
 <details>
 <summary>还有一些在折腾的（点开）</summary>
+
+- <img src="https://raw.githubusercontent.com/Alervery/mouse-speed-switcher/main/docs/images/app-icon.png" width="22" alt="mouse-speed-switcher" /> **[鼠标速度切换器](https://github.com/Alervery/mouse-speed-switcher)**：Rust / Win32，XInput 鼠标移动、速度曲线与可配置启动器。
+- <img src="https://raw.githubusercontent.com/Alervery/headset-hotkey/main/docs/images/app-icon.svg" width="22" alt="headset-hotkey" /> **[耳机热键工具](https://github.com/Alervery/headset-hotkey)**：C# / Windows 原生接口，媒体键映射与本地诊断；实际耳机联动仍待确认。
+- <img src="https://raw.githubusercontent.com/Alervery/gpt-mini-personal-patches/main/docs/images/app-icon.png" width="22" alt="gpt-mini-personal-patches" /> **[GPT Mini 改造补丁](https://github.com/Alervery/gpt-mini-personal-patches)**：基于 CoimgRain 上游，项目分页、折叠屏侧栏与回滚；采用上游非商业源码许可。
 
 - **行情数据可视化工作台**：React / FastAPI / 图表实践，个人私有项目。
 - **[Miniqmt-skill](https://github.com/Alervery/Miniqmt-skill)**：Fork 自 [xiaxiaoqian/miniqmt-skill](https://github.com/xiaxiaoqian/miniqmt-skill)，用于学习 MiniQMT / XtQuant。
