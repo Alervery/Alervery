@@ -34,9 +34,10 @@
 ### 🚀 主要长期项目
 
 <details>
-**  RadarWeb 行情数据可视化工作台（私有）**
 
-围绕 A 股盘中观察与复盘，把市场业务、数据工程、前后端开发、复杂图表与 AI 辅助研究整合到同一套多模块工作台中。
+<summary>RadarWeb 个人量化行情数据可视化工作台（私有）</summary>
+
+围绕 A 股盘中观察与复盘，把市场业务、数据工程、前后端开发、复杂图表与 AI 辅助、策略编写、极速实盘交易、策略回测研究整合到同一套多模块工作台中。
 
 - **界面与功能**：高密度看盘布局，涵盖情绪与连板梯队、板块轮动与资金宽度、个股分时与 K 线、历史快照与复盘、风险提示、消息推送和 AI 辅助分析。
 - **技术栈**：React、TypeScript、Tailwind CSS、Zustand；Python、FastAPI、SQLite；ECharts、Lightweight Charts，以及 REST / WebSocket 通信。
