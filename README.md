@@ -31,31 +31,19 @@
   <img src="./assets/git.svg" alt="Git" />
 </p>
 
-### 📚 正在学习
+### 🚀 主要长期项目
 
 <details>
-<summary>学习方向与实践（点开）</summary>
+**  RadarWeb 行情数据可视化工作台（私有）**
 
-| 方向 | 当前实践 | 大概在做什么 |
-| :--- | :--- | :--- |
-| 🐍 Python / FastAPI | API 与数据处理 | 接口聚合、缓存、自动化脚本 |
-| 🟦 TypeScript / React | 多端界面 | Web、浏览器扩展、状态管理 |
-| 🤖 Android / Java | 客户端实践 | 独立 App、本机存储与适配 |
-
-</details>
-
-### 🚀 项目与实践
-
-**主要长期项目 · RadarWeb 行情数据可视化工作台（私有）**
-
-这是我目前主要折腾、持续投入的个人项目，也是工程量较大的全栈实践。围绕 A 股盘中观察与复盘，把市场业务、数据工程、前后端开发、复杂图表与 AI 辅助研究整合到同一套多模块工作台中。
+围绕 A 股盘中观察与复盘，把市场业务、数据工程、前后端开发、复杂图表与 AI 辅助研究整合到同一套多模块工作台中。
 
 - **界面与功能**：高密度看盘布局，涵盖情绪与连板梯队、板块轮动与资金宽度、个股分时与 K 线、历史快照与复盘、风险提示、消息推送和 AI 辅助分析。
 - **技术栈**：React、TypeScript、Tailwind CSS、Zustand；Python、FastAPI、SQLite；ECharts、Lightweight Charts，以及 REST / WebSocket 通信。
 - **设计思路**：前端组织图表联动与工作区状态；后端按数据适配、聚合计算和接口分层，通过缓存与后台任务协调多来源数据，并区分实时、历史、过期和缺失状态。持续处理功能迭代、性能、数据一致性与回归验证。
 
 基于第三方数据源的授权与版权边界，以及金融平台合规方面的考虑，目前仅公开功能、界面与技术设计概览，**源码及数据不对外开放**。
-
+</details>
 **近期开源项目**
 
 | 项目 | 语言 | 简介 |
@@ -66,6 +54,7 @@
 | <img src="https://raw.githubusercontent.com/Alervery/uviewer-android/main/docs/images/app-icon.svg" width="22" alt="uviewer-android" /> [Uviewer Android](https://github.com/Alervery/uviewer-android) | C++ / Java | 基于 YOUYOU-Remote-ns 的 Android x86_64 适配；原生输入、MediaCodec 与 AAudio。 |
 
 <details>
+  
 <summary>还有一些在折腾的（点开）</summary>
 
 - <img src="https://raw.githubusercontent.com/Alervery/mouse-speed-switcher/main/docs/images/app-icon.png" width="22" alt="mouse-speed-switcher" /> **[鼠标速度切换器](https://github.com/Alervery/mouse-speed-switcher)**：Rust / Win32，XInput 鼠标移动、速度曲线与可配置启动器。
