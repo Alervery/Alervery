@@ -1,26 +1,28 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/64623792?v=4&amp;s=264" width="128" alt="Alervery 的 GitHub 头像" />
+<img src="https://avatars.githubusercontent.com/u/64623792?v=4&amp;s=264" width="128" alt="Alervery's GitHub avatar" />
 
 # Alervery
 
-**AI 应用 / 数据工具 / 个人项目**
+**English** · [简体中文](https://github.com/Alervery/Alervery/blob/main/README.zh-CN.md)
 
-喜欢折腾 AI、多端应用与数据可视化，把日常需求做成能用的小工具。
+**AI applications / Data tools / Personal projects**
 
-[GitHub](https://github.com/Alervery) · [公开仓库](https://github.com/Alervery?tab=repositories) · [联系我](#-联系我)
+I build practical tools around AI, multi-device applications and data visualization.
+
+[GitHub](https://github.com/Alervery) · [Public repositories](https://github.com/Alervery?tab=repositories) · [Contact](#-contact)
 
 </div>
 
 ---
 
-### 👋 关于我
+### 👋 About me
 
-- 🧩 做一些 Web、浏览器扩展和 Android 小项目，关注实际使用体验。
-- 🧠 使用 Codex 等工具协作开发，持续学习 AI 接口与 Agent 技能。
-- 📊 折腾数据接口、图表和自动化，也整理使用文档与发布版本。
+- 🧩 I work on web apps, browser extensions and Android tools, with a focus on everyday usability.
+- 🧠 I develop with Codex and other coding tools while learning AI APIs and agent skills.
+- 📊 My projects cover data integration, charts, automation, documentation and releases.
 
-### 🧰 技术栈
+### 🧰 Tech stack
 
 <p>
   <img src="./assets/python.svg" alt="Python" />
@@ -31,56 +33,56 @@
   <img src="./assets/git.svg" alt="Git" />
 </p>
 
-### 🚀 主要长期项目
+### 🚀 Main long-term project
 
 <details>
+<summary>RadarWeb — Personal market-data visualization workspace (private)</summary>
 
-<summary>RadarWeb 个人量化行情数据可视化工作台（私有）</summary>
+A multi-module workspace for observing and reviewing China's A-share market. It brings together market workflows, data engineering, frontend and backend development, interactive charts, AI assistance, strategy development, latency-conscious live-trading execution and backtesting research.
 
-围绕 A 股盘中观察与复盘，把市场业务、数据工程、前后端开发、复杂图表与 AI 辅助、策略编写、极速实盘交易、策略回测研究整合到同一套多模块工作台中。
+- **Interface and features:** A dense market-monitoring layout with sentiment and limit-up ladders, sector rotation and market breadth, intraday and candlestick charts, historical snapshots and reviews, risk alerts, notifications and AI-assisted analysis.
+- **Technology:** React, TypeScript, Tailwind CSS and Zustand; Python, FastAPI and SQLite; ECharts and Lightweight Charts; REST and WebSocket communication.
+- **Design:** The frontend coordinates chart interactions and workspace state. The backend separates data adapters, aggregation and APIs. Caches and background tasks coordinate multiple sources while distinguishing live, historical, stale and missing data. Ongoing work covers features, performance, data consistency and regression checks.
 
-- **界面与功能**：高密度看盘布局，涵盖情绪与连板梯队、板块轮动与资金宽度、个股分时与 K 线、历史快照与复盘、风险提示、消息推送和 AI 辅助分析。
-- **技术栈**：React、TypeScript、Tailwind CSS、Zustand；Python、FastAPI、SQLite；ECharts、Lightweight Charts，以及 REST / WebSocket 通信。
-- **设计思路**：前端组织图表联动与工作区状态；后端按数据适配、聚合计算和接口分层，通过缓存与后台任务协调多来源数据，并区分实时、历史、过期和缺失状态。持续处理功能迭代、性能、数据一致性与回归验证。
+Because of third-party data licensing, copyright boundaries and financial-platform compliance considerations, only the feature, interface and technical-design overview is public. **The application source code and data are not distributed.**
 
-基于第三方数据源的授权与版权边界，以及金融平台合规方面的考虑，目前仅公开功能、界面与技术设计概览，**源码及数据不对外开放**。
 </details>
-**近期开源项目**
 
-| 项目 | 语言 | 简介 |
+**Recent open-source projects**
+
+| Project | Languages | Description |
 | :--- | :--- | :--- |
-| [绊代酱 Bindai](https://github.com/Alervery/bindai) | TypeScript / Java | 基于 BibiGPT-v1 二次开发的 AI 视频学习工具，提供浏览器扩展与 Android App。 |
-| [TdxQuant_skill](https://github.com/Alervery/TdxQuant_skill) | Python / Markdown | 通达信 TdxQuant 接口的 Agent 技能、文档与示例整理。 |
-| <img src="https://raw.githubusercontent.com/Alervery/qinglan/main/public/assets/qinglan-icon.png" width="22" alt="qinglan" /> [青岚 Qinglan](https://github.com/Alervery/qinglan) | TypeScript / Java / Electron | PC 与 Android 共用的学习罗盘；本地资料、自配 AI、透明悬浮盘，保留开源算法来源。 |
-| <img src="https://raw.githubusercontent.com/Alervery/uviewer-android/main/docs/images/app-icon.svg" width="22" alt="uviewer-android" /> [Uviewer Android](https://github.com/Alervery/uviewer-android) | C++ / Java | 基于 YOUYOU-Remote-ns 的 Android x86_64 适配；原生输入、MediaCodec 与 AAudio。 |
+| [Bindai](https://github.com/Alervery/bindai) | TypeScript / Java | An AI video-learning tool derived from BibiGPT-v1, with a browser extension and an Android app. |
+| [TdxQuant_skill](https://github.com/Alervery/TdxQuant_skill) | Python / Markdown | Agent-skill instructions, documentation and examples for the TdxQuant API. |
+| <img src="https://raw.githubusercontent.com/Alervery/qinglan/main/public/assets/qinglan-icon.png" width="22" alt="Qinglan" /> [Qinglan](https://github.com/Alervery/qinglan) | TypeScript / Java / Electron | A traditional-culture learning compass for PC and Android, with local reference material, user-configured AI and a transparent desktop widget. Upstream algorithm sources are credited. |
+| <img src="https://raw.githubusercontent.com/Alervery/uviewer-android/main/docs/images/app-icon.svg" width="22" alt="Uviewer Android" /> [Uviewer Android](https://github.com/Alervery/uviewer-android) | C++ / Java | An Android x86_64 adaptation of YOUYOU-Remote-ns, with native input, MediaCodec and AAudio. |
 
 <details>
-  
-<summary>还有一些在折腾的（点开）</summary>
+<summary>More projects and experiments</summary>
 
-- <img src="https://raw.githubusercontent.com/Alervery/mouse-speed-switcher/main/docs/images/app-icon.png" width="22" alt="mouse-speed-switcher" /> **[鼠标速度切换器](https://github.com/Alervery/mouse-speed-switcher)**：Rust / Win32，XInput 鼠标移动、速度曲线与可配置启动器。
-- <img src="https://raw.githubusercontent.com/Alervery/headset-hotkey/main/docs/images/app-icon.svg" width="22" alt="headset-hotkey" /> **[耳机热键工具](https://github.com/Alervery/headset-hotkey)**：C# / Windows 原生接口，媒体键映射与本地诊断；实际耳机联动仍待确认。
-- <img src="https://raw.githubusercontent.com/Alervery/gpt-mini-personal-patches/main/docs/images/app-icon.png" width="22" alt="gpt-mini-personal-patches" /> **[GPT Mini 改造补丁](https://github.com/Alervery/gpt-mini-personal-patches)**：基于 CoimgRain 上游，项目分页、折叠屏侧栏与回滚；采用上游非商业源码许可。
+- <img src="https://raw.githubusercontent.com/Alervery/mouse-speed-switcher/main/docs/images/app-icon.png" width="22" alt="Mouse Speed Switcher" /> **[Mouse Speed Switcher](https://github.com/Alervery/mouse-speed-switcher):** Rust / Win32; XInput mouse movement, response curves and a configurable launcher.
+- <img src="https://raw.githubusercontent.com/Alervery/headset-hotkey/main/docs/images/app-icon.svg" width="22" alt="Headset Hotkey" /> **[Headset Hotkey](https://github.com/Alervery/headset-hotkey):** C# / native Windows APIs; media-key mapping and local diagnostics. End-to-end operation with the physical headset still needs verification.
+- <img src="https://raw.githubusercontent.com/Alervery/gpt-mini-personal-patches/main/docs/images/app-icon.png" width="22" alt="GPT Mini personal patches" /> **[GPT Mini personal patches](https://github.com/Alervery/gpt-mini-personal-patches):** A modification layer based on CoimgRain's upstream project, adding project pagination, a foldable-screen sidebar and rollback support. It follows the upstream non-commercial source license.
 
-- **[Miniqmt-skill](https://github.com/Alervery/Miniqmt-skill)**：Fork 自 [xiaxiaoqian/miniqmt-skill](https://github.com/xiaxiaoqian/miniqmt-skill)，用于学习 MiniQMT / XtQuant。
+- **[Miniqmt-skill](https://github.com/Alervery/Miniqmt-skill):** Forked from [xiaxiaoqian/miniqmt-skill](https://github.com/xiaxiaoqian/miniqmt-skill) for learning MiniQMT / XtQuant.
 
 </details>
 
-### 📊 GitHub 数据
+### 📊 GitHub data
 
 <details>
-<summary>查看公开仓库与语言概览</summary>
+<summary>Public repository and language overview</summary>
 
 <p align="center">
-  <img src="./assets/github-overview.svg" width="420" alt="公开仓库概览" />
-  <img src="./assets/languages.svg" width="420" alt="公开仓库主要语言概览" />
+  <img src="./assets/github-overview.svg" width="420" alt="Public repository overview" />
+  <img src="./assets/languages.svg" width="420" alt="Primary languages of public repositories" />
 </p>
 
-<sub>公开数据快照；语言仅统计已标注主要语言的仓库，包含 Fork。<a href="https://github.com/Alervery">查看公开活动</a></sub>
+<sub>A public-data snapshot. Language counts include forks and only repositories with a reported primary language. <a href="https://github.com/Alervery">View public activity</a>.</sub>
 
 </details>
 
-### 📮 联系我
+### 📮 Contact
 
-- 🐙 GitHub：[@Alervery](https://github.com/Alervery)
-- 💬 项目问题与建议，欢迎在对应公开仓库的 Issues 中交流。
+- 🐙 GitHub: [@Alervery](https://github.com/Alervery)
+- 💬 For project questions and suggestions, open an issue in the relevant public repository.
