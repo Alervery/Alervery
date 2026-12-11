@@ -1,25 +1,31 @@
-# 主页维护
+# Maintaining this profile
 
-## 头像
+**English** | [简体中文](CUSTOMIZE.zh-CN.md)
 
-README 引用当前 GitHub 账号的头像，不另外上传或设置头像。账号头像由本人维护，主页稿沿用本人已设置的图片。
+## Bilingual documentation
 
-## 调整介绍
+Use English in `README.md` and keep the complete Simplified Chinese version in `README.zh-CN.md`. Put language links near the top of both files. Update both versions together, including project descriptions, limitations and links.
 
-主要内容集中在根目录 `README.md`，按“关于我、技术栈、正在学习、近期开源项目、GitHub 数据、联系我”六个模块组织。
+This is also the documentation convention for my own public projects. Keep upstream attribution and license terms in both versions. Forks retain their upstream documentation and identity.
 
-近期开源项目只列公开作品。正在学习、补充项目和 GitHub 数据默认折叠；不展示 Star、排名或工作经历长文。
+## Avatar
 
-## 在 GitHub 网页上修改
+The README uses the avatar already set on my GitHub account. Editing this repository does not change the account avatar.
 
-打开 [编辑主页正文](https://github.com/Alervery/Alervery/edit/main/README.md)，修改文字或项目表格。可先点 Preview 查看排版，再点 Commit changes 并确认保存，概况页就会使用新的 README。
+## Content and layout
 
-日常修改入口是 `Alervery/Alervery` 仓库根目录的 `README.md`，也可以从文件页的铅笔按钮进入。更改正文不会修改 GitHub 账号头像。
+The profile covers About me, Tech stack, the main long-term project and public projects, GitHub data, and Contact. Keep the current structure and compact project table. Additional projects and statistics are collapsed by default. Do not add star rankings or a long employment history.
 
-## 技术标签
+RadarWeb is a private project. Its public description covers features and high-level design only; do not add application source, data, credentials or private deployment details.
 
-标签是本仓库内的 SVG 文件。修改 `tools/build_badges.py` 后运行它，即可重新生成。不依赖外部统计或徽章服务。
+## Editing on GitHub
 
-## 更新数据图卡
+Open [the English editor](https://github.com/Alervery/Alervery/edit/main/README.md) or [the Chinese editor](https://github.com/Alervery/Alervery/edit/main/README.zh-CN.md). Edit the text or project table, check Preview, then choose Commit changes to save. The English README is displayed on the profile; the language link opens the Chinese file.
 
-运行 `python tools/update_stats.py`。脚本只读取 GitHub 公开数据，不使用令牌；生成本仓库内的图卡和快照，不包含 Star 数据。
+## Technology labels
+
+The labels are SVG files in this repository. Edit `tools/build_badges.py` and run it to regenerate them. They do not depend on an external statistics or badge service.
+
+## Public-data cards
+
+Run `python tools/update_stats.py`. The script reads public GitHub data without a token and generates the local cards and snapshot. It does not include star counts.
