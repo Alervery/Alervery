@@ -4,7 +4,7 @@
 
 # Alervery
 
-[English](https://github.com/Alervery) · **简体中文**
+**简体中文** · [English](https://github.com/Alervery/Alervery/blob/main/README.en.md)
 
 **AI 应用 / 数据工具 / 个人项目**
 
@@ -58,7 +58,7 @@
 | <img src="https://raw.githubusercontent.com/Alervery/uviewer-android/main/docs/images/app-icon.svg" width="22" alt="uviewer-android" /> [Uviewer Android](https://github.com/Alervery/uviewer-android) | C++ / Java | 基于 YOUYOU-Remote-ns 的 Android x86_64 适配；原生输入、MediaCodec 与 AAudio。 |
 
 <details>
-  
+
 <summary>还有一些在折腾的（点开）</summary>
 
 - <img src="https://raw.githubusercontent.com/Alervery/mouse-speed-switcher/main/docs/images/app-icon.png" width="22" alt="mouse-speed-switcher" /> **[鼠标速度切换器](https://github.com/Alervery/mouse-speed-switcher)**：Rust / Win32，XInput 鼠标移动、速度曲线与可配置启动器。
