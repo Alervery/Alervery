@@ -21,6 +21,8 @@ I build practical tools around AI, multi-device applications and data visualizat
 - 🧩 I work on web apps, browser extensions and Android tools, with a focus on everyday usability.
 - 🧠 I develop with Codex and other coding tools while learning AI APIs and agent skills.
 - 📊 My projects cover data integration, charts, automation, documentation and releases.
+- 🌐 **Networking and systems practice:** I explore streaming, cross-device remote access, OpenWrt routers, ZTE CPE devices and portable Wi-Fi hotspots. My personal projects involve device setup, networking and connectivity troubleshooting.
+- 🗄️ **Storage and home lab:** I explore remote disk mounting, file sharing and NAS setups. I document configuration, deployment, troubleshooting and maintenance.
 
 ### 🧰 Tech stack
 
