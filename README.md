@@ -63,7 +63,10 @@
 
 - <img src="https://raw.githubusercontent.com/Alervery/mouse-speed-switcher/main/docs/images/app-icon.png" width="22" alt="mouse-speed-switcher" /> **[鼠标速度切换器](https://github.com/Alervery/mouse-speed-switcher)**：Rust / Win32，XInput 鼠标移动、速度曲线与可配置启动器。
 - <img src="https://raw.githubusercontent.com/Alervery/headset-hotkey/main/docs/images/app-icon.svg" width="22" alt="headset-hotkey" /> **[耳机热键工具](https://github.com/Alervery/headset-hotkey)**：C# / Windows 原生接口，媒体键映射与本地诊断；实际耳机联动仍待确认。
-- <img src="https://raw.githubusercontent.com/Alervery/gpt-mini-personal-patches/main/docs/images/app-icon.png" width="22" alt="gpt-mini-personal-patches" /> **[GPT Mini 改造补丁](https://github.com/Alervery/gpt-mini-personal-patches)**：基于 CoimgRain 上游，项目分页、折叠屏侧栏与回滚；采用上游非商业源码许可。
+- <img src="https://raw.githubusercontent.com/Alervery/gpt-mini-personal-patches/main/docs/images/app-icon.png" width="22" alt="gpt-mini-personal-patches" /> **[GPT Mini 改造补丁](https://github.com/Alervery/gpt-mini-personal-patches)**：基于 CoimgRain 上游，项目分页、折叠屏侧栏与回滚；采用上游非商业源码许可。  
+- 远程串流 / 远程桌面类产品的协议与二进制分析，并用一套架构级复刻做交叉验证。
+- 传输层调优实验：起手带宽、拥塞与码率自适应、弱网容错策略的对比。
+- 加密与鉴权实现阅读：握手、密钥协商、证书校验链路，从工程实现角度看协议。
 
 - **[Miniqmt-skill](https://github.com/Alervery/Miniqmt-skill)**：Fork 自 [xiaxiaoqian/miniqmt-skill](https://github.com/xiaxiaoqian/miniqmt-skill)，用于学习 MiniQMT / XtQuant。
 
