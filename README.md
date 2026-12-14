@@ -65,6 +65,7 @@
 
 - <img src="https://raw.githubusercontent.com/Alervery/mouse-speed-switcher/main/docs/images/app-icon.png" width="22" alt="mouse-speed-switcher" /> **[鼠标速度切换器](https://github.com/Alervery/mouse-speed-switcher)**：Rust / Win32，XInput 鼠标移动、速度曲线与可配置启动器。
 - <img src="https://raw.githubusercontent.com/Alervery/headset-hotkey/main/docs/images/app-icon.svg" width="22" alt="headset-hotkey" /> **[耳机热键工具](https://github.com/Alervery/headset-hotkey)**：C# / Windows 原生接口，媒体键映射与本地诊断；实际耳机联动仍待确认。
+- 🖥️ **[DesktopGrid 桌面图标调节](https://github.com/Alervery/DesktopGrid)** 可单独调整 Windows 桌面图标的横向间距、纵向间距和大小，支持预览和恢复初始设置。[下载免安装版](https://github.com/Alervery/DesktopGrid/releases/latest/download/DesktopGrid.exe)
 - <img src="https://raw.githubusercontent.com/Alervery/gpt-mini-personal-patches/main/docs/images/app-icon.png" width="22" alt="gpt-mini-personal-patches" /> **[GPT Mini 改造补丁](https://github.com/Alervery/gpt-mini-personal-patches)**：基于 CoimgRain 上游，项目分页、折叠屏侧栏与回滚；采用上游非商业源码许可。  
 - 远程串流 / 远程桌面类产品的协议与二进制分析，并用一套架构级复刻做交叉验证。
 - 传输层调优实验：起手带宽、拥塞与码率自适应、弱网容错策略的对比。
